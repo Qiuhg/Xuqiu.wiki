@@ -1,1 +1,1 @@
-Welcome to Grade Management System!
+Welcome to Grade Management System !
