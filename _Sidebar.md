@@ -8,7 +8,7 @@
 
 ## 项目成员与进度安排
 
-* [FAQ](https://github.com/onevcat/Kingfisher/wiki/FAQ)
+* [项目成员](https://github.com/Qiuhg/Xuqiu/wiki/%E9%A1%B9%E7%9B%AE%E6%88%90%E5%91%98)
 
 ## 专业术语
 
