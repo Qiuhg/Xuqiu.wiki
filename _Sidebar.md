@@ -1,8 +1,6 @@
 ## 项目概述
 
-* 功能介绍
-    * [Install Kingfisher](https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
-    * [Cheat Sheet](https://github.com/onevcat/Kingfisher/wiki/Cheat-Sheet)
+* 功能介绍(https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
 * 开发背景
 
 ## 项目背景
