@@ -4,7 +4,7 @@
 
 ## 项目背景
 
-* [开发背景](https://github.com/Qiuhg/Xuqiu.wiki.git)
+* [开发背景](https://github.com/Qiuhg/Xuqiu/wiki/%E5%BC%80%E5%8F%91%E8%83%8C%E6%99%AF)
 
 ## 项目成员与进度安排
 
