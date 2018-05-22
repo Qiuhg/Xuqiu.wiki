@@ -6,9 +6,9 @@
 
 * [开发背景](https://github.com/Qiuhg/Xuqiu/wiki/%E5%BC%80%E5%8F%91%E8%83%8C%E6%99%AF)
 
-## 项目成员与工作分配
+## 项目成员与进度安排
 
-* [项目成员](https://github.com/Qiuhg/Xuqiu/wiki/%E9%A1%B9%E7%9B%AE%E6%88%90%E5%91%98)
+* [项目成员与工作分配](https://github.com/Qiuhg/Xuqiu/wiki/%E9%A1%B9%E7%9B%AE%E6%88%90%E5%91%98)
 
 ## 专业术语
 
