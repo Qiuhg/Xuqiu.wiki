@@ -1,6 +1,6 @@
 ## 项目概述
 
-* [总体介绍](https://github.com/Qiuhg/Xuqiu/wiki/%E5%8A%9F%E8%83%BD%E4%BB%8B%E7%BB%8D)
+* [总体介绍](https://github.com/Qiuhg/Xuqiu/wiki/%E6%80%BB%E4%BD%93%E4%BB%8B%E7%BB%8D)
 
 ## 项目背景
 
