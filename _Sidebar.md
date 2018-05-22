@@ -17,6 +17,6 @@
 * [系统的开放性和系统的可扩充性](https://github.com/Qiuhg/Xuqiu/wiki/%E7%B3%BB%E7%BB%9F%E7%9A%84%E5%BC%80%E6%94%BE%E6%80%A7%E5%92%8C%E7%B3%BB%E7%BB%9F%E7%9A%84%E5%8F%AF%E6%89%A9%E5%85%85%E6%80%A7)
 * [系统的易用性和易维护性](https://github.com/Qiuhg/Xuqiu/wiki/%E7%B3%BB%E7%BB%9F%E7%9A%84%E6%98%93%E7%94%A8%E6%80%A7%E5%92%8C%E6%98%93%E7%BB%B4%E6%8A%A4%E6%80%A7)
 * [系统的标准性](https://github.com/Qiuhg/Xuqiu/wiki/%E7%B3%BB%E7%BB%9F%E7%9A%84%E6%A0%87%E5%87%86%E6%80%A7)
-* [具体任务需求](https://github.com/Qiuhg/Xuqiu.wiki.git)
+* [具体任务需求](https://github.com/Qiuhg/Xuqiu/wiki/%E5%85%B7%E4%BD%93%E4%BB%BB%E5%8A%A1%E9%9C%80%E6%B1%82)
 
 ## Q&A
