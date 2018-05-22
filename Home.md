@@ -1,1 +1,1 @@
-Welcome to the Xuqiu wiki!
+Welcome to Grade Management System!
