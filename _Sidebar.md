@@ -1,6 +1,6 @@
 ## 项目概述
 
-* 功能介绍(https://github.com/onevcat/Kingfisher/wiki/Installation-Guide)
+* [功能介绍](https://github.com/Qiuhg/Xuqiu.wiki.git)
 * 开发背景
 
 ## 项目背景
