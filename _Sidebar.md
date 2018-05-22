@@ -18,6 +18,10 @@
 
 
 ## 详细需求
+* [系统处理的准确性和及时性](https://github.com/Qiuhg/Xuqiu.wiki.git)
+* [系统的开放性和系统的可扩充性](https://github.com/Qiuhg/Xuqiu.wiki.git)
+* [系统的易用性和易维护性](https://github.com/Qiuhg/Xuqiu.wiki.git)
 * [系统的标准性](https://github.com/Qiuhg/Xuqiu.wiki.git)
+* [具体任务需求](https://github.com/Qiuhg/Xuqiu.wiki.git)
 
 ## Q&A
