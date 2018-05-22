@@ -15,8 +15,9 @@
 
 ## 专业术语
 
-* [Change Log]
+
 
 ## 详细需求
+* [系统的标准性](https://github.com/Qiuhg/Xuqiu.wiki.git)
 
 ## Q&A
